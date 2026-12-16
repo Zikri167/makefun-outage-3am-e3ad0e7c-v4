@@ -11,11 +11,18 @@ DRAFT = (
     "somehow just been promoted to incident command."
 )
 
-# Stage 2: the tightened final line — same beats, one calm breath,
-# no promise that the fix itself is done.
+# Stage 2: tighten the draft by cutting the apology and the filler
+# around it, then keep only what a worried reader needs, in order:
+# what happened and when, that their data is safe, what is already
+# being undone, when the next update lands, and finally the pajama
+# joke as the release valve. Nothing here claims the fix is finished,
+# so the line stays honest while still reading in a single breath.
+# The string is split at those clause boundaries purely so each beat
+# is easy to scan in the source; joined together it is one line.
 FINAL = (
-    "Production is down at 3 A.M.; your data's safe, rolling back, "
-    "update in 15 min — on-call pajamas just rose to incident command."
+    "Production is down at 3 A.M.; "
+    "your data's safe, rolling back, update in 15 min — "
+    "on-call pajamas just rose to incident command."
 )
 
 
